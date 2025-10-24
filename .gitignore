@@ -3,7 +3,8 @@
 # -----------------------------
 
 # Output artifacts and generated bundles
-output/
+output/*
+!output/.gitkeep
 calico-precheck-*/
 *.tar.gz
 
