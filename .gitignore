@@ -1,0 +1,48 @@
+# -----------------------------
+# Calico Precheck Project .gitignore
+# -----------------------------
+
+# Output artifacts and generated bundles
+output/
+calico-precheck-*/
+*.tar.gz
+
+# Temporary working directories and cache
+*.tmp
+*.bak
+*.log
+*.err
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python/Virtualenvs (if used for tooling)
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Shell linting cache (e.g., ShellCheck temporary files)
+*.sh.swp
+*.sh~
+
+# GitHub Actions local test artifacts
+.github/workflows/*.bak
+.github/workflows/*.tmp
+
+# Archives and zips
+*.zip
+*.tar
+*.tgz
+*.gz
+
+# Optional build folders (if Makefile or CI creates any)
+build/
+dist/
